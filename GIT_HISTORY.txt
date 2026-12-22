@@ -1,0 +1,4 @@
+Git history included in the .git directory.
+This is a newly initialized repository snapshot; it does not recreate earlier development commits.
+
+924a956 (HEAD -> master) Initial submission snapshot

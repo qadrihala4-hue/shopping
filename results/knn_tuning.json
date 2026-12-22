@@ -1,0 +1,7 @@
+{
+  "best_params": {
+    "knn__n_neighbors": 5,
+    "knn__weights": "uniform"
+  },
+  "best_cv_f1": 0.4950350260888037
+}
